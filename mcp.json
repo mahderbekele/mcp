@@ -1,0 +1,24 @@
+{
+    "name": "openai_vector_store_connector",
+    "description": "Query information from my OpenAI vector store",
+    "type": "python",
+    "entry_point": "./main.py",
+    "env": {
+      "OPENAI_API_KEY": "sk-your-api-key-here"
+    },
+    "inputs": [
+      {
+        "name": "query",
+        "type": "string",
+        "description": "The question or topic to search in the vector store"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "response",
+        "type": "string",
+        "description": "The AI-generated answer using the vector store context"
+      }
+    ]
+  }
+  

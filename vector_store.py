@@ -34,4 +34,4 @@ def query_vector_store(query: str):
                 if getattr(content_item, "type", None) == "output_text":
                     return content_item.text
 
-    return "⚠️ No text response found in the output."
+    return "No text response found in the output."
